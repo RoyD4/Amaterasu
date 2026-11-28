@@ -27,3 +27,7 @@ Attraction Worldは、ダンジョン探索、RPG、アスレチック、レー�
 - アプリ版・OS版での将来互換性を目指します。これらの技術的成立・実装・提供は未検証で、保証するものではありません。
 
 記録日：2026年11月16日。構想・内容は今後の検討で変更される可能性があります。
+
+### 関連研究構想 / Related Concepts
+
+- [Amaterasu Shared Arena Concept（ASAC）— Amaterasu 共有アリーナ構想](AMATERASU_SHARED_ARENA_CONCEPT.md)（2026-11-28追加。研究構想・未実装）
