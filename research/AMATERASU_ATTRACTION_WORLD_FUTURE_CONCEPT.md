@@ -31,3 +31,4 @@ Attraction Worldは、ダンジョン探索、RPG、アスレチック、レー�
 ### 関連研究構想 / Related Concepts
 
 - [Amaterasu Shared Arena Concept（ASAC）— Amaterasu 共有アリーナ構想](AMATERASU_SHARED_ARENA_CONCEPT.md)（2026-11-28追加。研究構想・未実装）
+- [Amaterasu Living Dungeon Concept（ALDC）— Amaterasu 生きたダンジョン構想](AMATERASU_LIVING_DUNGEON_CONCEPT.md)（2026-12-01追加。研究構想・未実装）
