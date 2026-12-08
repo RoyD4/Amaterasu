@@ -6,4 +6,6 @@
 - [Amaterasu Body-driven Motion Generation — 研究構想 / Research concept](AMATERASU_BODY_DRIVEN_MOTION_GENERATION.md)
 - [Amaterasu Motion Generation Intelligence / Motion Trace Foundation — 研究構想 / Research concept](AMATERASU_MOTION_GENERATION_INTELLIGENCE_CONCEPT.md)
 
+- [Design-Driven Functional Garment Generation — 研究構想 / Research concept](AMATERASU_DESIGN_DRIVEN_FUNCTIONAL_GARMENT_CONCEPT.md)
+
 対象日と実際の作成日、仮説と結果、既存技術と独自研究要素を分けて記録します。新規記録はテンプレートを使用し、公開確認後に一覧へ追加します。
