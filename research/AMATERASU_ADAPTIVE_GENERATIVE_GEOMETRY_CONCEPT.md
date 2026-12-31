@@ -87,3 +87,46 @@ AMATERASU — Roy App Works
 - [Garment Plastic-model & Ring Surface Attachment](AMATERASU_GARMENT_PLASTIC_MODEL_CONCEPT.md)
 - [Design-Driven Functional Garment Generation](AMATERASU_DESIGN_DRIVEN_FUNCTIONAL_GARMENT_CONCEPT.md)
 - [Universal Spatial Compatibility](AMATERASU_UNIVERSAL_SPATIAL_COMPATIBILITY_CONCEPT.md)
+
+---
+
+## ACG — 日付付き追補 / Dated addendum
+
+追補作成日時 / Addendum prepared: 2026-12-31 15:08 JST  
+Research Status: Concept / Research Proposal  
+Implementation Status: Not Started
+
+以下は初回AGGA・WSG・ASG本文への追加構想です。 / The following is a later concept addendum to the initial AGGA, WSG and ASG text.
+
+### 日本語
+
+#### AMATERASU — Adaptive Connection Geometry（ACG、仮称）
+##### 適応型接続Geometry・接続特性管理
+
+Amaterasuでは、異なる構造や素材特性を持つGeometryを接続する際に、接続部分自体にも独立した特性を設定できる方式を構想しています。
+
+接続を単なる形状の位置合わせではなく、部品間の意味的な対応関係と接続固有の性質を持つ構造として管理することを目指します。接続強度、伸縮、曲げ、可動範囲等を将来の特性候補とし、両側の部品や素材の情報は独立して保持します。
+
+固定型、弾性型、可動型に加え、接続領域内で性質を段階的に変化させる方式も検討します。接続を点、線、面又は有限幅領域として扱い、対応や拘束のみで表現する場合と、必要な局所Geometryを生成する場合を区別する構想です。
+
+本構想はAGGAの発展候補であり、WSG、ASG及び既存の衣装・人体等の研究との将来的な連携を想定しています。衣装、人体、髪、Object、建築等への応用を検討しながら、部品の独立性、Recipe、意味ID、生成方式の交換及び保存復元との整合を目指します。
+
+本資料は将来の研究構想です。実装、物理的・医学的・構造的妥当性、接続強度、性能、互換性、新規性、特許取得又は第三者権利の非侵害を認定するものではありません。
+
+AMATERASU — Roy App Works
+
+### English
+
+#### AMATERASU — Adaptive Connection Geometry (ACG; proposed name)
+
+Amaterasu explores an approach in which connections between geometries with different structures or material properties can have their own independently defined characteristics.
+
+A connection would be represented not merely as geometric alignment, but as a relationship with semantic correspondences and connection-specific properties. Candidate properties include connection strength, extensibility, bending behavior, and permitted motion, while the connected parts retain their independent geometry and material information.
+
+The concept considers fixed, elastic, movable, and graded-transition connections. Connections may be represented at points, lines, surfaces, or finite-width regions, distinguishing correspondence- or constraint-based representations from locally generated connection geometry where needed.
+
+ACG is a proposed extension of AGGA, intended to explore future integration with WSG, ASG, and existing garment and body research. Potential applications include garments, avatars, hair, objects, and architecture. The goal is to preserve part independence, recipes, semantic identifiers, and compatibility with exchangeable generation methods and saved data.
+
+This document records a future research concept. It does not claim completed implementation, validated physical, medical, or structural behavior, connection strength, guaranteed performance or compatibility, novelty, patent status, or non-infringement of third-party rights.
+
+AMATERASU — Roy App Works
